@@ -32,9 +32,7 @@ function App() {
         <img
           className={styles.openFileButton}
           src={ReactIcon}
-          onClick={() => {
-            openFileChooser();
-          }}
+          onClick={openFileChooser}
         />
       </div>
     </div>
