@@ -27,7 +27,7 @@ function App() {
       <div className={styles.fileOpenContainer}>
         <input id="inputFile" className={styles.hidden} type="file" />
         <p className={styles.selectedFileDescription}>
-          {(file == null) ? 'Select file: ' : file!.webkitRelativePath}
+          {(file == null) ? 'Select file: ' : file!.name}
         </p>
         <img
           className={styles.openFileButton}
